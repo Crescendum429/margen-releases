@@ -2,7 +2,7 @@
   "versionCode": 3,
   "versionName": "0.3",
   "apkUrl": "https://github.com/Crescendum429/margen-releases/releases/download/v0.3/margen-0.3.apk",
-  "sha256": "690d2ebd8ffa288756dab0bd1d693ff0b74929226183bf12201058d60786c8e6",
+  "sha256": "30d206c6fa3893ce5ec28f3f62198768dde91c201abab813b4c79cee4c79c9ee",
   "sizeBytes": 42352626,
   "notes": "Estreno del canal de actualizaciones remotas. Incluye tutorial inicial, actualizador integrado y correcciones del widget."
 }
